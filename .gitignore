@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Logs, temporary files, and packaged archives
+*.log
+*.tmp
+*.zip
+.pytest_cache/
